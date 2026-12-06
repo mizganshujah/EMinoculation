@@ -1,0 +1,7 @@
+mlx-lm>=0.28
+anthropic>=0.40
+pandas>=2.0
+numpy
+matplotlib
+tabulate
+easy-dataset-share

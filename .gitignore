@@ -1,0 +1,10 @@
+# Never commit training data, trained adapters or raw model generations.
+raw/
+data/
+adapters/
+outputs/
+results/hand_labels.csv
+*.zip.enc.extracted/
+.venv/
+__pycache__/
+.env
